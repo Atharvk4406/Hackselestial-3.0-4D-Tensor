@@ -1,0 +1,21 @@
+{
+  "source": "code-archive",
+  "archive": "class-coins-and-checkins-main.zip",
+  "stack": "TanStack Start (Lovable template tanstack_start_ts_current), React 19, Tailwind v4, shadcn/ui",
+  "capabilities": [
+    {"capability": "code", "source": "9 routes (login + 8 owner pages), components, business rules in src/lib, sample data in src/data, 4 test files", "outcome": "migrate", "status": "verified", "next_action": null},
+    {"capability": "schema", "source": "absent: no database; data is typed sample files in src/data", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "records", "source": "absent: fictional sample data bundled in code", "outcome": "migrate with code", "status": "verified", "next_action": null},
+    {"capability": "auth identities", "source": "absent: login form opens dashboard without accounts (stated on the page)", "outcome": "preserve as-is", "status": "verified", "next_action": "real sign-in is a later stage in roadmap.md, awaiting owner's go-ahead"},
+    {"capability": "authorization", "source": "absent", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "uploaded file bytes", "source": "absent", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "external providers", "source": "absent: no payments, email, AI, analytics or storage calls", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "public endpoints", "source": "absent: no src/routes/api", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "callbacks", "source": "absent", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "webhooks", "source": "absent", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "schedules", "source": "absent", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "secrets", "source": "absent: no environment variables read", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "cutover", "source": "no external callers or dashboards to repoint", "outcome": "none", "status": "not_applicable", "next_action": null},
+    {"capability": "verification", "source": "build, vitest suite, browser check of login and owner pages", "outcome": "build OK, 14 tests pass, login and all 8 owner pages load", "status": "verified", "next_action": null}
+  ]
+}
